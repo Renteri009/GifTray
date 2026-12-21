@@ -1,0 +1,5 @@
+outputs/
+*.exe
+api.dat
+Data/
+.env
